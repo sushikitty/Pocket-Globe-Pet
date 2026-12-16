@@ -1,2 +1,33 @@
-# Pocket-Globe-Pet
-A little pet living its own little life in a globe. 
+# Pocket Globe Pet
+
+A cozy, tamagotchi-style virtual pet that lives inside a low-poly snow globe.
+
+Your pet hatches from an egg with its own look and personality, then lives on the real clock: it wakes up, eats, plays, picks up hobbies and goes to bed at night. Seasons and weather follow the real calendar, so there's snow in winter, cherry blossoms in spring and falling leaves in autumn.
+
+![Pocket Globe Pet](icons/icon-512.png)
+
+## Play
+
+Open the game in your browser: **https://YOUR-USERNAME.github.io/pocket-globe-pet/**
+
+### Add it to your phone
+- **Android (Chrome):** open the game, tap the **⋮** menu, then **Add to Home screen** or **Install app**.
+- **iPhone (Safari):** open the game, tap **Share**, then **Add to Home Screen**.
+
+It works offline after the first visit.
+
+## Things to do
+- Pet it, give snacks and play games to earn coins
+- Shop for gifts that unlock new hobbies: fishing, photography, bug catching and more
+- Collect sketches, treasures, fish, photos, stickers and bugs in your terrarium
+- Read your pet's diary and watch its personality grow
+- Get visits from Globe friends, or add friends with a friend code
+- Swirl the globe to stir up a seasonal flurry
+
+## Your save
+Your pet is saved in your browser on this device. To move it to another device or browser, use **Export save** at the bottom of the page, then **Import save** on the other device.
+
+## Built with
+- A single HTML file, no build step
+- [three.js](https://threejs.org) r128 (MIT license), included in the page
+- Fredoka and Nunito fonts from Google Fonts
