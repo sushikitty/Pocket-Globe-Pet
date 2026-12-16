@@ -8,7 +8,7 @@ Your pet hatches from an egg with its own look and personality, then lives on th
 
 ## Play
 
-Open the game in your browser: **https://YOUR-USERNAME.github.io/pocket-globe-pet/**
+Open the game in your browser: **https://sushikitty.github.io/pocket-globe-pet/**
 
 ### Add it to your phone
 - **Android (Chrome):** open the game, tap the **⋮** menu, then **Add to Home screen** or **Install app**.
