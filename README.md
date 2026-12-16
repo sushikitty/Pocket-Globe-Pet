@@ -28,6 +28,7 @@ It works offline after the first visit.
 Your pet is saved in your browser on this device. To move it to another device or browser, use **Export save** at the bottom of the page, then **Import save** on the other device.
 
 ## Built with
-- A single HTML file, no build step
-- [three.js](https://threejs.org) r128 (MIT license), included in the page
+- HTML
+- [three.js](https://threejs.org) r128
+- Claude Code
 - Fredoka and Nunito fonts from Google Fonts
