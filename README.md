@@ -24,6 +24,14 @@ It works offline after the first visit.
 - Get visits from Globe friends, or add friends with a friend code
 - Swirl the globe to stir up a seasonal flurry
 
+## Planned Features
+- customizable cottage interior, with furniture,wallpaper, and flooring options.
+- Online real-time friend visits
+- More sketches, treasures, fish, stickers and bugs to collect.
+- Possible adventure option to send pet out to explore on missions for exclusive treasures, furniture, etc.
+- Quality of life enhancements
+- More to come
+
 ## Your save
 Your pet is saved in your browser on this device. To move it to another device or browser, use **Export save** at the bottom of the page, then **Import save** on the other device.
 
