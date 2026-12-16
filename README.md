@@ -1,6 +1,6 @@
 # Pocket Globe Pet
 
-A cozy, tamagotchi-style virtual pet that lives inside a low-poly snow globe.
+A cozy, virtual pet that lives inside a low-poly snow globe.
 
 Your pet hatches from an egg with its own look and personality, then lives on the real clock: it wakes up, eats, plays, picks up hobbies and goes to bed at night. Seasons and weather follow the real calendar, so there's snow in winter, cherry blossoms in spring and falling leaves in autumn.
 
@@ -16,7 +16,7 @@ Open the game in your browser: **https://sushikitty.github.io/Pocket-Globe-Pet/*
 
 It works offline after the first visit.
 
-## Things to do
+## Current things to do
 - Pet it, give snacks and play games to earn coins
 - Shop for gifts that unlock new hobbies: fishing, photography, bug catching and more
 - Collect sketches, treasures, fish, photos, stickers and bugs in your terrarium
