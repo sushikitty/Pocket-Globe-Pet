@@ -16,7 +16,7 @@ Open the game in your browser: **https://sushikitty.github.io/Pocket-Globe-Pet/*
 
 It works offline after the first visit.
 
-## Current things to do
+## Current Features
 - Pet it, give snacks and play games to earn coins
 - Shop for gifts that unlock new hobbies: fishing, photography, bug catching and more
 - Collect sketches, treasures, fish, photos, stickers and bugs in your terrarium
@@ -25,7 +25,7 @@ It works offline after the first visit.
 - Swirl the globe to stir up a seasonal flurry
 
 ## Planned Features
-- customizable cottage interior, with furniture,wallpaper, and flooring options.
+- Customizable cottage interior, with furniture,wallpaper, and flooring options.
 - Online real-time friend visits
 - More sketches, treasures, fish, stickers and bugs to collect.
 - Possible adventure option to send pet out to explore on missions for exclusive treasures, furniture, etc.
